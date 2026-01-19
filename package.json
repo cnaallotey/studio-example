@@ -1,0 +1,20 @@
+{
+  "name": "studio-example",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview"
+  },
+  "dependencies": {
+    "@nuxt/a11y": "1.0.0-alpha.1",
+    "@nuxt/content": "^3.10.0",
+    "@nuxt/ui": "4.3.0",
+    "better-sqlite3": "^12.6.2",
+    "nuxt": "^4.2.2",
+    "nuxt-studio": "1.1.0",
+    "typescript": "^5.6.3"
+  }
+}
